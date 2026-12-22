@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Download OpenFormat 0.3.4 for Windows · Aman Infor</title>
+<title>Download OpenFormat 0.3.5 for Windows · Aman Infor</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#f2f6fa;color:#132940;font:16px/1.55 system-ui,sans-serif}
@@ -31,16 +31,24 @@ section p:last-child{margin-bottom:0}
 <header><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#075cc3"/><path d="M6 22 14 7h3l7 15h-4l-5-10-5 10z" fill="white"/></svg>Aman Infor</header>
 <article>
 <h1>OpenFormat</h1>
-<p>Version 0.3.4 &nbsp;·&nbsp; Windows &nbsp;·&nbsp; Java 21 or newer</p>
-<a class="download" href="OpenFormat-Windows-0.3.4.zip" download><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Download for Windows</a>
-<small>OpenFormat-Windows-0.3.4.zip &nbsp;·&nbsp; 36.9 MB</small>
+<p>Version 0.3.5 &nbsp;·&nbsp; Windows &nbsp;·&nbsp; Amazon Corretto 21</p>
+<a class="download" href="OpenFormat-Windows-0.3.5.zip" download><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Download for Windows</a>
+<small>OpenFormat-Windows-0.3.5.zip &nbsp;·&nbsp; 36.9 MB</small>
 <details><summary>Verify the download (SHA-256)</summary>
-<pre><code>732891b9b16cda7ed5c992c5d2fda0dbe8f525985088eeb9b715cd03bc662b26</code></pre></details>
+<pre><code>9b19d99241765709d75805b689e87c01e75ecf20f93451aa1d1547b708ef4eef</code></pre></details>
+<details open><summary>What changed in 0.3.5</summary>
+<ul>
+<li>OpenFormat finds the newest working 64-bit Corretto 21 under its own Java folder. M3 keeps its existing Java settings.</li>
+<li>DB2 7.1 setup defaults the local schema to <code>MILJDTA</code>. Enter the site's CSYTAB language or press Enter for blank. Existing YAML stays unchanged.</li>
+<li><code>start-server.cmd</code> opens the default browser once the server is ready. Use <code>run-server.cmd</code> for unattended startup.</li>
+<li>Update checks and downloads use <code>aman-infor.github.io</code>.</li>
+</ul></details>
 <section><h2>New installation</h2>
-<p>Extract the ZIP, run <code>setup.cmd</code>, then run <code>start-server.cmd</code> with the same Windows account.</p>
+<p>Extract OpenFormat, then extract the 64-bit Amazon Corretto 21 JDK ZIP into <code>Java\AmazonCorretto</code> inside the OpenFormat folder. Run <code>setup.cmd</code>, then <code>start-server.cmd</code> with the same Windows account.</p>
 <h2>Update an existing installation</h2>
-<p>To switch to Aman Infor downloads, <a href="check-update.ps1" download>save the update script</a> as <code>check-update.ps1</code> beside <code>check-update.cmd</code>. Replace the old script once, including after installing from the 0.3.4 ZIP.</p>
-<p>Run <code>check-update.cmd</code> and accept the download. Stop the server, back up the installation and restart with your usual CMD.</p></section>
+<p>For versions through 0.3.4, <a href="check-update.ps1" download>save the new checker</a> as <code>check-update.ps1</code> beside <code>check-update.cmd</code>. Run the CMD and accept the download. Stop the server and back up the installation and jobs database.</p>
+<p>The updater replaces only the JAR. To enable local Java detection and browser launch, extract Corretto as above and copy <code>java-runtime.ps1</code>, <code>start.ps1</code>, <code>start-configured.ps1</code> and <code>start-server.cmd</code> from the new ZIP before restarting. Preserve custom launcher changes and your existing configuration. For the new setup prompts, also copy <code>setup.ps1</code> and <code>templates</code>.</p>
+<p>Restart with your usual CMD and confirm version 0.3.5. See <code>Windows-runtime.md</code> in the ZIP for older launcher upgrades and rollback.</p></section>
 </article>
 </main>
 </body>

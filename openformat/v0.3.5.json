@@ -3,8 +3,8 @@
     "assets":  [
                    {
                        "name":  "OpenFormat-Windows-0.3.5.zip",
-                       "digest":  "sha256:9b19d99241765709d75805b689e87c01e75ecf20f93451aa1d1547b708ef4eef",
-                       "size":  36853437
+                       "digest":  "sha256:0702df0246691a1aee353bf9022c81a85b5c559a3845a2e148a91890b3040697",
+                       "size":  36846076
                    }
                ]
 }

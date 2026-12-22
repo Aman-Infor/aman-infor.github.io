@@ -1,10 +1,10 @@
 {
-    "tag_name":  "v0.3.6",
+    "tag_name":  "v0.3.7",
     "assets":  [
                    {
-                       "name":  "OpenFormat-Windows-0.3.6.zip",
-                       "digest":  "sha256:14030d27e25d65e9df5671f83065ce7328953a4210d1bda2a653f22afa13636d",
-                       "size":  36856926
+                       "name":  "OpenFormat-Windows-0.3.7.zip",
+                       "digest":  "sha256:2ac9998da59f3cba994865c1326e829ea45a74727053a6241b831ebd21b4b71e",
+                       "size":  36858124
                    }
                ]
 }

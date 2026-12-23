@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Download OpenFormat 0.3.8 for Windows · Aman Infor</title>
+<title>Download OpenFormat 0.3.9 for Windows · Aman Infor</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#f2f6fa;color:#132940;font:16px/1.55 system-ui,sans-serif}
@@ -31,21 +31,22 @@ section p:last-child{margin-bottom:0}
 <header><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#075cc3"/><path d="M6 22 14 7h3l7 15h-4l-5-10-5 10z" fill="white"/></svg>Aman Infor</header>
 <article>
 <h1>OpenFormat</h1>
-<p>Version 0.3.8 &nbsp;·&nbsp; Windows &nbsp;·&nbsp; Amazon Corretto 21</p>
-<a class="download" href="OpenFormat-Windows-0.3.8.zip" download><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Download for Windows</a>
-<small>OpenFormat-Windows-0.3.8.zip &nbsp;·&nbsp; 36.9 MB</small>
+<p>Version 0.3.9 &nbsp;·&nbsp; Windows &nbsp;·&nbsp; Amazon Corretto 21</p>
+<a class="download" href="OpenFormat-Windows-0.3.9.zip" download><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Download for Windows</a>
+<small>OpenFormat-Windows-0.3.9.zip &nbsp;·&nbsp; 37.1 MB</small>
 <details><summary>Verify the download (SHA-256)</summary>
-<pre><code>8e98a2d6f1c809188fa725dda30366ec3354af578eae99f29eb8118ed81fa428</code></pre></details>
-<details open><summary>What changed in 0.3.8</summary>
+<pre><code>779729dc49ada6dfd8c3df1f566b7f807b10099ca0622b258de338b4ae2f17f0</code></pre></details>
+<details open><summary>What changed in 0.3.9</summary>
 <ul>
-<li>Setup checks Windows compatibility, offers port 8080 or 48731, and can start OpenFormat automatically through Task Scheduler.</li>
-<li>Install now and activate ITA production later with <code>configure-ita.cmd</code>. Confirm the registered callback and use the approved production settings.</li>
-<li>If ITA cannot return a file status, you can check again. A lookup error no longer marks the file as rejected.</li></ul></details>
+<li>Open a completed run with B110 records to view the trial balance by account, check totals and export to Excel.</li>
+<li>Expand or collapse the trial balance from its heading. A progress indicator appears while the file loads, and you can retry if the read fails.</li>
+<li>Choose light, dark or high contrast mode and an accent color. The Hebrew interface also has updated date pickers, grid filters and dialog controls.</li></ul></details>
 <section><h2>New installation</h2>
 <p>Extract OpenFormat and run <code>setup.cmd</code>. If Java is missing, enter Y to download and verify Amazon Corretto 21 for Windows x64 from <code>corretto.aws</code>. For offline installation, extract the JDK ZIP into <code>Java\AmazonCorretto</code> first. Choose scheduled startup or run <code>start-server.cmd</code> manually under the same Windows account.</p>
 <h2>Update an existing installation</h2>
-<p>Run <code>check-update.cmd</code> and accept the download. Stop the server and back up the installation and jobs database. Restart with your usual CMD and confirm version 0.3.8.</p>
-<p><strong>To enable the new setup options</strong>, after activating the new JAR, copy the supplied CMD and PS1 files and the <code>templates</code> folder together from the ZIP. Preserve site-specific changes. The updater replaces only the JAR. Keep your existing YAML and <code>openformat.local.clixml</code>.</p>
+<p>Run <code>check-update.cmd</code> and accept the download. Stop the server and back up the installation and jobs database. Restart with your usual CMD and confirm version 0.3.9.</p>
+<p>Updating from 0.3.8 requires no changes to scripts, configuration or SQL packs.</p>
+<p>To enable the setup and ITA options introduced in 0.3.8 on an older installation, activate the new JAR and copy the supplied CMD and PS1 files and the <code>templates</code> folder together from the ZIP. Preserve site-specific changes. The updater replaces only the JAR. Keep your existing YAML and <code>openformat.local.clixml</code>.</p>
 <details><summary>Upgrading from 0.3.4 or earlier</summary>
 <p>Before updating, <a href="check-update.ps1" download>save the Aman Infor checker</a> as <code>check-update.ps1</code> beside <code>check-update.cmd</code>. For local Java detection and browser launch, extract Corretto as above and copy <code>java-runtime.ps1</code>, <code>start.ps1</code>, <code>start-configured.ps1</code>, <code>start-server.cmd</code> and <code>templates</code> from the new ZIP before restarting. Preserve custom launcher changes. See <code>Windows-runtime.md</code> for older launcher upgrades and rollback.</p>
 </details></section>

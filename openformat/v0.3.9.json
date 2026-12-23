@@ -1,0 +1,10 @@
+{
+    "tag_name":  "v0.3.9",
+    "assets":  [
+                   {
+                       "name":  "OpenFormat-Windows-0.3.9.zip",
+                       "digest":  "sha256:779729dc49ada6dfd8c3df1f566b7f807b10099ca0622b258de338b4ae2f17f0",
+                       "size":  37149239
+                   }
+               ]
+}
